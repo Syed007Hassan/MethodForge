@@ -1,0 +1,18 @@
+{
+  "name": "methodforge",
+  "description": "MethodForge turns recurring engineering judgment into reusable agent skills.",
+  "author": {
+    "name": "Syed Muhammed Hassan Ali",
+    "url": "https://github.com/Syed007Hassan"
+  },
+  "homepage": "https://github.com/Syed007Hassan/MethodForge",
+  "repository": "https://github.com/Syed007Hassan/MethodForge",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "claude-code",
+    "plugin",
+    "workflow"
+  ],
+  "skills": "./skills/"
+}

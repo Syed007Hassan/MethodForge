@@ -1,0 +1,20 @@
+{
+  "name": "methodforge",
+  "interface": {
+    "displayName": "MethodForge"
+  },
+  "plugins": [
+    {
+      "name": "methodforge",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

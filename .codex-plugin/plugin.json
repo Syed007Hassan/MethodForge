@@ -1,0 +1,38 @@
+{
+  "name": "methodforge",
+  "version": "0.1.0",
+  "description": "MethodForge turns recurring engineering judgment into reusable agent skills.",
+  "author": {
+    "name": "Syed Muhammed Hassan Ali",
+    "url": "https://github.com/Syed007Hassan"
+  },
+  "homepage": "https://github.com/Syed007Hassan/MethodForge",
+  "repository": "https://github.com/Syed007Hassan/MethodForge",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "codex",
+    "claude-code",
+    "plugin",
+    "workflow"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MethodForge",
+    "shortDescription": "Engineering methods for code, agents, and architecture",
+    "longDescription": "Reusable engineering judgment packaged as agent skills for code, agents, docs, review, security, and architecture.",
+    "developerName": "Syed Muhammed Hassan Ali",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Syed007Hassan/MethodForge",
+    "defaultPrompt": [
+      "Use the relevant MethodForge method for this engineering task.",
+      "Review, structure, document, or secure this work using the right method skill.",
+      "Translate this AI-agent engineering request into concrete runtime changes."
+    ],
+    "brandColor": "#2563EB"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "syed-hassan",
+  "owner": {
+    "name": "Syed Muhammed Hassan Ali"
+  },
+  "description": "Syed Muhammed Hassan Ali's reusable Claude Code plugin bundle.",
+  "plugins": [
+    {
+      "name": "methodforge",
+      "source": "./",
+      "description": "Engineering methods for code, agents, docs, security, reviews, and architecture.",
+      "author": {
+        "name": "Syed Muhammed Hassan Ali"
+      }
+    }
+  ]
+}
